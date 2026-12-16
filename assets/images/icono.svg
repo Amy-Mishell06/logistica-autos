@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="iconBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="24" y="24" width="464" height="464" rx="108" fill="url(#iconBg)" />
+
+  
+  <path d="M 150 488 L 218 220 L 294 220 L 362 488 Z" fill="url(#roadGrad)" />
+  <line x1="256" y1="235" x2="256" y2="275" stroke="#BAE6FD" stroke-width="8" stroke-linecap="round" opacity="0.6" />
+  <line x1="256" y1="305" x2="256" y2="355" stroke="#BAE6FD" stroke-width="8" stroke-linecap="round" opacity="0.6" />
+
+  
+  <path d="M 256 76 C 216 76 184 108 184 148 C 184 198 256 254 256 254 C 256 254 328 198 328 148 C 328 108 296 76 256 76 Z" fill="#FACC15" />
+  <circle cx="256" cy="146" r="28" fill="#1E3A8A" />
+
+  
+  <g transform="translate(0, 18)">
+    
+    <path d="M 164 300 L 186 244 C 192 232 204 226 218 226 L 294 226 C 308 226 320 232 326 244 L 348 300 Z" fill="#F8FAFC" />
+    <path d="M 184 294 L 198 252 C 202 244 208 240 218 240 L 294 240 C 304 240 310 244 314 252 L 328 294 Z" fill="#1E293B" />
+
+    
+    <rect x="142" y="294" width="228" height="78" rx="24" fill="#FFFFFF" />
+
+    
+    <rect x="158" y="362" width="38" height="28" rx="10" fill="#0F172A" />
+    <rect x="316" y="362" width="38" height="28" rx="10" fill="#0F172A" />
+
+    
+    <rect x="160" y="314" width="36" height="16" rx="8" fill="#38BDF8" />
+    <rect x="316" y="314" width="36" height="16" rx="8" fill="#38BDF8" />
+
+    
+    <rect x="214" y="318" width="84" height="22" rx="8" fill="#1E293B" />
+
+    
+    <path d="M 134 406 Q 256 426 378 406" stroke="#FACC15" stroke-width="10" stroke-linecap="round" fill="none" />
+    <path d="M 168 430 Q 256 444 344 430" stroke="#FACC15" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.65" />
+  </g>
+</svg>

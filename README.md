@@ -11,6 +11,7 @@ Aplicación Flutter para el seguimiento de un vehículo durante su traslado. Per
 ## Contenido
 
 - [Roles y funcionalidades](#roles-y-funcionalidades)
+- [Vista de la aplicación y capturas](#vista-de-la-aplicacion-capturas)
 - [Arquitectura limpia](#arquitectura-limpia)
 - [Requisitos previos](#requisitos-previos)
 - [Configuración de Supabase](#configuración-de-supabase)
@@ -32,6 +33,27 @@ Funcionalidades compartidas:
 - **Seguimiento de ubicación:** la ubicación se envía a Supabase cada 15 segundos y se observa en el mapa de [OpenStreetMap](https://www.openstreetmap.org/) mediante `flutter_map`. El mapa muestra el marcador del vehículo cuando hay una posición disponible y un marcador para el destino fijo configurado en la aplicación.
 - **Tiempo estimado de llegada (ETA):** la aplicación solicita a la API pública de [OSRM](https://project-osrm.org/) la distancia y duración de la ruta por carretera. Si falla el cálculo, muestra un mensaje de error y permite reintentar.
 - **Chat en tiempo real:** conductor y supervisor comparten mensajes asociados al vehículo mediante Supabase Realtime. Los mensajes automáticos del sistema también se muestran en el chat.
+
+<a id="vista-de-la-aplicacion-capturas"></a>
+## Vista de la Aplicación / Capturas
+
+Las siguientes capturas corresponden a archivos existentes en `evidencias/`. Son vistas estáticas; consulta [VERIFICACION.md](VERIFICACION.md) para conocer qué escenarios están validados y cuáles siguen pendientes.
+
+| Inicio | Sensor real | Sensor simulado |
+|---|---|---|
+| ![Inicio con las opciones de conductor y supervisor](evidencias/1_7_1_escenario_1_entrar_rol.jpeg) | ![Pantalla del conductor con fuente real](evidencias/1_7_2_escenario_1_lectura_sensor_real.jpeg) | ![Pantalla del conductor con fuente simulada](evidencias/1_7_2_escenario_2_sensor_simulado.jpeg) |
+| Muestra las dos opciones de rol. | Lectura del acelerómetro y etiqueta «Fuente: Real». | Control del sensor y etiqueta «Fuente: Simulada». |
+
+| Mapa del supervisor | Solicitud de ubicación | Chat del supervisor |
+|---|---|---|
+| ![Vista del mapa del supervisor](evidencias/1_7_3_escenario_1_mapa_supervisor.jpeg) | ![Diálogo del sistema que solicita permiso de ubicación](evidencias/1_7_3_escenario_2_permiso_ubicacion.jpeg) | ![Chat abierto en la pantalla del supervisor](evidencias/1_7_5_escenario_1_chat_supervisor.jpeg) |
+| Vista estática del mapa. | Diálogo de solicitud; no representa la denegación del permiso. | Conversación visible desde el rol supervisor. |
+
+### Ilustraciones e icono
+
+| Conductor | Supervisor | Icono de la aplicación |
+|---|---|---|
+| ![Ilustración del conductor](assets/images/conductor.png) | ![Ilustración del supervisor](assets/images/supervisor.svg) | ![Icono de launcher](assets/images/icono.png) |
 
 ## Arquitectura limpia
 
